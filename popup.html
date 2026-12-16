@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 280px; margin: 0; padding: 16px; font: 14px system-ui, sans-serif; color: #1f2937; }
+    h1 { font-size: 16px; margin: 0 0 4px; }
+    #status { color: #6b7280; margin: 0 0 14px; font-size: 13px; }
+    label { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-top: 1px solid #e5e7eb; }
+    label.disabled { opacity: .45; }
+    input[type=checkbox] { width: 36px; height: 20px; accent-color: #2563eb; }
+    .row { display: flex; gap: 8px; margin-top: 12px; }
+    button { flex: 1; padding: 8px; border: 1px solid #d1d5db; border-radius: 6px; background: #f9fafb; cursor: pointer; font: inherit; }
+    button:hover { background: #eef2ff; }
+  </style>
+</head>
+<body>
+  <h1>Popup Fixer</h1>
+  <p id="status">Checking this page…</p>
+
+  <label>Enabled everywhere <input type="checkbox" id="global"></label>
+  <label id="siteLabel"><span>Enabled on <b id="host">this site</b></span> <input type="checkbox" id="site"></label>
+
+  <div class="row">
+    <button id="restore">Show hidden</button>
+    <button id="rescan">Rescan</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
